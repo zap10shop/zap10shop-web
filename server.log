@@ -1,0 +1,4 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\paulo\\.accio\\accounts\\1727450019\\agents\\DID-F456DA-2B0D4C\\project']
+INFO:     Uvicorn running on http://0.0.0.0:8005 (Press CTRL+C to quit)
+INFO:     Started reloader process [10592] using StatReload
+ERROR:    Error loading ASGI app. Could not import module "zap10shop.main".
